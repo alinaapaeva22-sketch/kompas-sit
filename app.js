@@ -11,7 +11,7 @@ const slidesData = [
     actionText: "Выбрать снаряжение",
     actionView: "catalog",
     // ФОТО 1 (Баннер 1 — широкий пейзаж гор / Кавказский хребет):
-    bg: "file:///C:/Users/MAIBENBEN/Downloads/2%20фото.png"
+    bg: "slide1.jpg.png"
   },
   {
     tag: "ЖУРНАЛ ПУТЕШЕСТВИЙ",
